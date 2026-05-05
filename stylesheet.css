@@ -1,0 +1,186 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #121212;
+    margin: 0;
+    padding: 0;
+    color: #e0e0e0;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    margin: 30px 0 10px;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+/* Add Button */
+a[href="/add"] {
+    display: block;
+    width: 160px;
+    margin: 10px auto 20px;
+    text-align: center;
+    padding: 10px;
+    background: #00c853;
+    color: white;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+a[href="/add"]:hover {
+    background: #00b248;
+    transform: scale(1.05);
+}
+
+/* Table */
+table {
+    width: 85%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #2c2c2c;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background: #252525;
+}
+
+tr:nth-child(odd) {
+    background: #1e1e1e;
+}
+
+tr:hover {
+    background: #333;
+    transition: 0.2s;
+}
+
+/* Action Buttons */
+td a {
+    margin: 0 5px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+/* Edit */
+td a[href*="update"] {
+    background: #2979ff;
+}
+
+td a[href*="update"]:hover {
+    background: #1c54b2;
+    transform: scale(1.1);
+}
+
+/* Delete */
+td a[href*="delete"] {
+    background: #d50000;
+}
+
+td a[href*="delete"]:hover {
+    background: #9b0000;
+    transform: scale(1.1);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive (Mobile) */
+@media (max-width: 768px) {
+    table {
+        width: 95%;
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+    a[href="/add"] {
+        width: 140px;
+        font-size: 14px;
+    }
+}
+/* Form Styling */
+.form-container {
+    width: 350px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #1e1e1e;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.form-container label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.form-container input {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    background: #2c2c2c;
+    color: white;
+}
+
+.form-container input:focus {
+    outline: none;
+    background: #333;
+}
+
+.form-container button {
+    margin-top: 15px;
+    padding: 10px;
+    background: #00c853;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-container button:hover {
+    background: #00b248;
+    transform: scale(1.05);
+}
+.back-btn {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    color: #fff;
+}
